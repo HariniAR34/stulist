@@ -1,5 +1,7 @@
 .App {
   text-align: center;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #eaf6ff 0%, #ffffff 70%);
 }
 
 .App-logo {
@@ -36,3 +38,60 @@
     transform: rotate(360deg);
   }
 }
+
+.nav {
+  background: linear-gradient(90deg, #860b91 0%, #d21bd8 100%);
+  color: white;
+  padding: 10px 18px;
+  box-shadow: 0 4px 18px rgba(27,111,216,0.15);
+}
+.nav-inner{
+  position:relative;
+  max-width:1000px;
+  margin:0 auto;
+  height:52px;
+}
+.nav .links a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  padding:6px 10px;
+  border-radius:6px;
+}
+.container{
+  max-width:900px;
+  margin:24px auto;
+  padding:0 12px;
+}
+.cards{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:center;
+}
+.card{
+  background:#f7f7f7;
+  border-radius:6px;
+  box-shadow:0 1px 3px rgba(0,0,0,0.08);
+  width:220px;
+}
+.card-body{padding:12px}
+.card h3{margin:0 0 6px}
+.card p{margin:0 0 10px;color:#333}
+button{background: linear-gradient(90deg,#0b3d91,#1b6fd8);color:#fff;border:none;padding:8px 10px;border-radius:6px;cursor:pointer;box-shadow:0 6px 14px rgba(11,61,145,0.12)}
+button[disabled]{opacity:0.6;cursor:default}
+button.remove{background: linear-gradient(90deg,#de3624,#e74c3c)}
+.empty{color:#d36211;font-style:italic}
+
+.page h2{margin-top:6px;text-align:center;color:#0b3d91}
+
+.nav .links .fav{position:absolute;left:14px;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.06)}
+.nav .links .right{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:rgba(255,255,255,0.06)}
+.nav-inner h1{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;font-size:18px;letter-spacing:0.4px}
+
+.nav .links a:hover{background:rgba(255,255,255,0.12)}
+
+.card{transition:transform .18s ease,box-shadow .18s ease}
+.card:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(11,61,145,0.08)}
+
+.page{padding:8px 0}
